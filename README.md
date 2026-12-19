@@ -2,7 +2,7 @@
 
 # Hi, I'm Muhammad Abdullah 👋
 
-**Computer Science Student at UET Lahore | Python, AI & Automation Developer | Software Engineering**
+**AI, Python & Automation Developer | Computer Vision & Software Engineering**
 
 [![GitHub Profile](https://img.shields.io/badge/GitHub-abdullahshahid78907890--lang-181717?style=for-the-badge&logo=github)](https://github.com/abdullahshahid78907890-lang)
 ![Focus](https://img.shields.io/badge/Focus-AI%20%7C%20Automation%20%7C%20Python-0A66C2?style=for-the-badge)
@@ -14,12 +14,12 @@
 
 ## About Me
 
-I am a Computer Science undergraduate at the **University of Engineering and Technology (UET), Lahore**, focused on building practical software across **Artificial Intelligence, Computer Vision, Python Automation, Data Structures & Algorithms, and Software Engineering**.
+I build practical, production-minded software across **Artificial Intelligence, Computer Vision, Python Automation, Data Structures & Algorithms, and Software Engineering**.
 
-- Building **AI-powered desktop tools** with Python, PyQt5, OpenCV, and ONNX Runtime.
-- Exploring **workflow automation**, data pipelines, and applied machine learning.
-- Strengthening core **Software Engineering** fundamentals: UML system modeling, OOP, and algorithm analysis.
-- Also experienced in **responsive front-end web development** (HTML5, CSS3, JavaScript, Bootstrap).
+- Developing **AI-powered desktop applications** with Python, PyQt5, OpenCV, and ONNX Runtime.
+- Engineering **workflow automation**, data pipelines, and applied machine learning tools.
+- Designing clean, scalable systems with solid **Software Engineering**, UML modeling, OOP, and algorithm fundamentals.
+- Building **modern responsive web interfaces** with HTML5, CSS3, JavaScript, and Bootstrap.
 
 ---
 
